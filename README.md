@@ -4,15 +4,6 @@ A convolutional neural network built from scratch in PyTorch to classify CIFAR-1
 
 **Final result: 78.8% accuracy on the hold-out test set after only 10 epochs of training.**
 
-## Files
-
-| File | Description |
-| --- | --- |
-| `CIFAR10_CNN_PyTorch.ipynb` | Full code: data loading, model, training, experiments and evaluation |
-| `CIFAR10_Test_Predictions.csv` | The final model's predictions for the 4,000 test images (`image_id`, `predicted_class`) |
-| `CIFAR10_Project_Plan.pdf` | Project plan written before development |
-| `CIFAR10_Project_Report.pdf` | Report on the architecture, experiments and results |
-
 ## Data
 
 - **Train:** the 50,000 official CIFAR-10 training images
@@ -56,7 +47,7 @@ Vehicles were classified best (automobile F1 0.90). Similar animals were the har
 
 ## How to run
 
-1. Open `CIFAR10_CNN_PyTorch.ipynb` in Google Colab.
+1. Open the notebook in Google Colab.
 2. Set **Runtime → Change runtime type → T4 GPU**.
 3. Run all cells. CIFAR-10 downloads automatically. Training all the experiments takes about 20–30 minutes.
 
